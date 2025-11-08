@@ -1,0 +1,469 @@
+        <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>New Scheme of Work 2025/2026 Curriculum</title>
+<style>
+  body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #f8faf8;
+    margin: 0;
+    color: #222;
+  }
+
+  /* ====== Top Navigation ====== */
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 50px;
+    background: #ffffff;
+    border-bottom: 1px solid #dce7dc;
+  }
+
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .logo-circle {
+    width: 32px;
+    height: 32px;
+    background-color: #0a692e;
+    border-radius: 50%;
+  }
+
+  .logo span {
+    font-weight: 600;
+    font-size: 1.1em;
+    color: #0a692e;
+  }
+
+  .nav-links a {
+    color: #0a692e;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: 500;
+  }
+
+  .nav-links a:hover {
+    text-decoration: underline;
+  }
+
+  /* ====== Header Section ====== */
+  header {
+    background-color: #f3fbf4;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 1px solid #d8e6da;
+  }
+
+  header h1 {
+    margin: 0;
+    color: #0a692e;
+    font-size: 1.8em;
+  }
+
+  header p {
+    color: #555;
+    font-size: 0.95em;
+  }
+
+  .breadcrumbs {
+    font-size: 0.9em;
+    color: #666;
+    margin-top: 10px;
+  }
+
+  /* ====== Main Container ====== */
+  .container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #fff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.05);
+  }
+
+  .section {
+    margin-bottom: 40px;
+  }
+
+  .section h2 {
+    font-size: 1.3em;
+    color: #0a692e;
+    margin-bottom: 20px;
+    border-left: 5px solid #0a692e;
+    padding-left: 10px;
+  }
+
+  /* ====== Quick Access Boxes ====== */
+  .quick-area {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+  }
+
+  .quick-left {
+    flex: 3;
+  }
+
+  .quick-right {
+    flex: 2;
+    text-align: left;
+    background: #f8fdf9;
+    border: 1px solid #cde9ce;
+    border-radius: 10px;
+    padding: 15px;
+  }
+
+  .quick-access {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .box {
+    flex: 1;
+    min-width: 260px;
+    background: #f7fdf8;
+    border: 1px solid #cde9ce;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+    transition: 0.3s;
+  }
+
+  .box:hover {
+    background-color: #e7f9ea;
+    transform: scale(1.02);
+  }
+
+  .box h3 {
+    color: #0a692e;
+    margin-bottom: 10px;
+  }
+
+  .box button {
+    background-color: #0a692e;
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+
+  .box button:hover {
+    background-color: #0d8c3f;
+  }
+
+  /* ====== Highlight & Lists ====== */
+  .highlight {
+    background-color: #fffbe6;
+    border-left: 5px solid #f5c518;
+    padding: 15px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+  }
+
+  .flex-lists {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+
+  .list {
+    flex: 1;
+    min-width: 280px;
+    background-color: #f8fdf9;
+    border: 1px solid #cce3cc;
+    padding: 15px;
+    border-radius: 10px;
+  }
+
+  .list h4 {
+    color: #0a692e;
+    margin-top: 0;
+    border-bottom: 1px solid #d9e9d9;
+    padding-bottom: 5px;
+  }
+
+  .list ul {
+    padding-left: 18px;
+  }
+
+  /* ====== Table Section ====== */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 0.95em;
+  }
+
+  table th, table td {
+    border: 1px solid #d8e8d8;
+    padding: 10px;
+  }
+
+  table th {
+    background-color: #e6f4ea;
+    color: #0a692e;
+    text-align: left;
+  }
+
+  /* ====== Footer ====== */
+  footer {
+    text-align: center;
+    padding: 15px;
+    background: #f3fbf4;
+    border-top: 1px solid #dce7dc;
+    color: #555;
+    font-size: 0.9em;
+  }
+</style>
+</head>
+<body>
+
+<!-- ====== NAVIGATION ====== -->
+<nav>
+  <div class="logo">
+    <div class="logo-circle"></div>
+    <span>Majority Choice</span>
+  </div>
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">Scholarships</a>
+    <a href="#">Past Questions</a>
+    <a href="#">Schemes of Work</a>
+    <a href="#">Tools</a>
+    <a href="#">Blog</a>
+    <a href="#">Contact</a>
+  </div>
+</nav>
+
+<!-- ====== HEADER ====== -->
+<header>
+  <h1>New Scheme of Work 2025/2026 Curriculum</h1>
+  <p>Stay updated with the latest Nigerian educational reforms and curriculum changes</p>
+  <div class="breadcrumbs">Home / Scheme of Works / New Curriculum 2025/2026</div>
+</header>
+
+<!-- ====== MAIN CONTENT ====== -->
+<div class="container">
+
+  <!-- Quick Access -->
+  <div class="section">
+    <div class="quick-area">
+      <div class="quick-left">
+        <h2>New Curriculum 2025/2026 - Quick Access</h2>
+        <div class="quick-access">
+          <div class="box">
+            <h3>Primary School</h3>
+            <p>Grades 1–6 subjects and new additions</p>
+            <button>View Subjects</button>
+          </div>
+          <div class="box">
+            <h3>Junior Secondary</h3>
+            <p>JSS 1–3 subjects and enhancements</p>
+            <button>View Subjects</button>
+          </div>
+          <div class="box">
+            <h3>Senior Secondary</h3>
+            <p>SSS 1–3 subjects and specializations</p>
+            <button>View Subjects</button>
+          </div>
+        </div>
+      </div>
+      <div class="quick-right">
+        <p><strong>Current Scheme of Works</strong></p>
+        <p>Access our comprehensive collection of current scheme of works</p>
+        <button style="background:#fff;border:1px solid #0a692e;color:#0a692e;padding:5px 10px;border-radius:5px;">View Current Scheme</button>
+        <hr>
+        <p>NERDC Official Website<br>Federal Ministry of Education<br>WAEC Nigeria</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Major Changes -->
+  <div class="section">
+    <h2>Major Changes in the New Curriculum</h2>
+    <div class="highlight">
+      <strong>The Big Shift:</strong> Vocational Training is now mandatory. 
+      Every JSS student must choose one trade subject. Every SS student keeps that trade as a core subject.
+      This is to create employable graduates with practical skills alongside academic work.
+    </div>
+
+    <div class="flex-lists">
+      <div class="list">
+        <h4>Mandatory Trade Subjects</h4>
+        <ul>
+          <li>Solar Photovoltaic Installation & Maintenance</li>
+          <li>Fashion Design & Garment Making</li>
+          <li>Beauty & Cosmetology</li>
+          <li>Computer Hardware & GSM Repairs</li>
+          <li>Horticulture & Crop Production</li>
+        </ul>
+      </div>
+
+      <div class="list">
+        <h4>Other Key Changes</h4>
+        <ul>
+          <li>Digital Technology – Core subject from Primary 4</li>
+          <li>Nigerian History – Standalone subject from Primary School</li>
+          <li>Citizenship Studies – New standalone subject</li>
+          <li>Senior Secondary Structure – 5 core + specialization</li>
+          <li>Trade Subject Remains – Compulsory for SS students</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Table Section -->
+  <div class="section">
+    <h2>Primary School Curriculum 2025/2026 (Grades 1–6)</h2>
+    <table>
+      <tr>
+        <th>S/N</th>
+        <th>Subject</th>
+        <th>Remarks</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>English Language</td>
+        <td>Enhanced with digital literacy</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Mathematics</td>
+        <td>Problem-solving focus</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Basic Science and Technology</td>
+        <td>Updated content</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Citizenship and Social Studies</td>
+        <td>Now includes Civic Education</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Religious Studies</td>
+        <td>Christian/Islamic options</td>
+      </tr>
+    </table>
+  </div>
+</div>
+
+<footer>
+  &copy; 2025 Scholarcopedia | All Rights Reserved
+</footer>
+
+</body>
+</html>
+    <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Curriculum Preview (HTML only)</title>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Primary School Curriculum 2025/2026</h1>
+    <p>Nigerian Educational Research and Development Council (NERDC) - Example preview</p>
+    
+
+  <!-- Two curriculum tables (Primary 1-3 and Primary 4-6) -->
+  <main>
+    <section>
+      <h2>Basic Education Curriculum Offering — Primary 1–3</h2>
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>S/N</th>
+            <th>Subject</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>English Studies</td></tr>
+          <tr><td>2</td><td>Mathematics</td></tr>
+          <tr><td>3</td><td>Nigerian Languages (one Nigerian language)</td></tr>
+          <tr><td>4</td><td>Basic Science</td></tr>
+          <tr><td>5</td><td>Physical & Health Education</td></tr>
+          <tr><td>6</td><td>CRS (for Christian pupils only) and IRS (for Muslim pupils only)</td></tr>
+          <tr><td>7</td><td>Social & Citizenship Studies</td></tr>
+          <tr><td>8</td><td>Cultural & Creative Arts (CCA)</td></tr>
+          <tr><td>9</td><td>Arabic Language (optional)</td></tr>
+        </tbody>
+      </table>
+      <p>Minimum of 9 and maximum of 10 subjects</p>
+    </section>
+
+    <section>
+      <h2>Basic Education Curriculum Offering — Primary 4–6</h2>
+      <table border="1" cellpadding="6" cellspacing="0">
+        <thead>
+          <tr>
+            <th>S/N</th>
+            <th>Subject</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1</td><td>English Studies</td></tr>
+          <tr><td>2</td><td>Mathematics</td></tr>
+          <tr><td>3</td><td>Nigerian Languages (Hausa, Igbo, Yoruba)</td></tr>
+          <tr><td>4</td><td>Basic Science and Technology</td></tr>
+          <tr><td>5</td><td>Physical & Health Education</td></tr>
+          <tr><td>6</td><td>Social Studies & Civic Education</td></tr>
+          <tr><td>7</td><td>Creative Arts</td></tr>
+          <tr><td>8</td><td>Religious Studies (Christian/Islamic)</td></tr>
+          <tr><td>9</td><td>Arabic Language (optional)</td></tr>
+          <tr><td>10</td><td>Digital Literacy (new addition)</td></tr>
+        </tbody>
+      </table>
+      <p>Minimum of 11 and maximum of 12 or 13 subjects</p>
+    </section>
+
+    <!-- Core subjects and learning areas laid out as lists -->
+    <section>
+      <h2>Core Subjects and Learning Areas</h2>
+      <h3>Language & Literacy</h3>
+      <ul>
+        <li>English Language (enhanced with digital literacy)</li>
+        <li>Nigerian Languages (Hausa, Igbo, Yoruba)</li>
+        <li>French (optional)</li>
+        <li>Reading and Comprehension Skills</li>
+        <li>Creative Writing & Expression</li>
+      </ul>
+
+      <h3>Mathematics & Sciences</h3>
+      <ul>
+        <li>Mathematics (problem-solving focused)</li>
+        <li>Basic Science and Technology</li>
+        <li>Environmental Studies</li>
+        <li>Agricultural Science (basic)</li>
+      </ul>
+
+      <h3>Social Studies & Arts</h3>
+      <ul>
+        <li>Social Studies (civic education integrated)</li>
+        <li>History & Geography</li>
+        <li>Cultural & Creative Arts</li>
+        <li>Physical & Health Education</li>
+      </ul>
+
+      <h3>New Additions
+      <div>
+          
+      </div>
+    
+    
